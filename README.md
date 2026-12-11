@@ -1,3 +1,3 @@
-# studyroom-app-la1326
+# Study-room Application
 
 - Added room availability search filter (SRA-3)
